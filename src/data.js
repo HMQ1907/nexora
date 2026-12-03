@@ -1,7 +1,9 @@
 // Toàn bộ nội dung website (tiếng Việt + tiếng Anh) — sửa tại đây.
 
-// Số điện thoại KHÔNG hiển thị trên trang, chỉ dùng để tạo link mở Zalo.
+// Số điện thoại hiển thị trên trang (bấm để gọi) và dùng để tạo link mở Zalo.
 export const contact = {
+  phone: '0965 649 531',
+  phoneUrl: 'tel:+84965649531',
   zaloUrl: 'https://zalo.me/0965649531',
   // Nơi nhận form. Để trống formKey: form sẽ soạn sẵn nội dung và mở Zalo.
   // Muốn nhận thẳng vào email: đăng ký miễn phí tại web3forms.com, dán access key vào formKey.
@@ -147,6 +149,7 @@ export const content = {
       lead: 'Điền vài thông tin, Nexora sẽ liên hệ lại trong một ngày làm việc. Muốn trao đổi nhanh hơn, hãy nhắn qua Zalo.',
       zaloTitle: 'Nhắn Nexora qua Zalo',
       zaloNote: 'Mở cuộc trò chuyện trong ứng dụng Zalo',
+      phoneLabel: 'Điện thoại',
       officeLabel: 'Văn phòng',
       office: '127 Ngô Thì Nhậm, phường Dĩ An, TP. Hồ Chí Minh',
       hoursLabel: 'Giờ làm việc',
@@ -305,6 +308,7 @@ export const content = {
       lead: "Leave a few details and we'll get back to you within one business day. For a quicker chat, message us on Zalo.",
       zaloTitle: 'Message Nexora on Zalo',
       zaloNote: 'Opens a chat in the Zalo app',
+      phoneLabel: 'Phone',
       officeLabel: 'Office',
       office: '127 Ngo Thi Nham, Di An Ward, Ho Chi Minh City',
       hoursLabel: 'Hours',

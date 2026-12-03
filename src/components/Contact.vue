@@ -17,6 +17,10 @@
           </a>
           <dl class="meta">
             <div>
+              <dt>{{ t.contact.phoneLabel }}</dt>
+              <dd><a :href="contact.phoneUrl" class="phone">{{ contact.phone }}</a></dd>
+            </div>
+            <div>
               <dt>{{ t.contact.officeLabel }}</dt>
               <dd>{{ t.contact.office }}</dd>
             </div>
@@ -321,6 +325,13 @@ onBeforeUnmount(() => {
 }
 .zalo:hover .zalo__arrow {
   transform: translate(4px, -4px);
+}
+.phone {
+  color: var(--ivory);
+  transition: color 0.3s;
+}
+.phone:hover {
+  color: var(--brass);
 }
 .meta {
   margin-top: 48px;

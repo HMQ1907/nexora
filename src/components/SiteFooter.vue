@@ -11,6 +11,7 @@
       <p ref="word" class="word" aria-hidden="true">Nexora</p>
       <div class="bottom">
         <span>© {{ year }} Nexora</span>
+        <a :href="contact.phoneUrl">{{ contact.phone }}</a>
         <span>{{ t.contact.office }}</span>
         <button type="button" class="totop" @click="scrollTo('#top')">{{ t.ui.top }}</button>
       </div>
@@ -102,6 +103,12 @@ nav a:hover {
   border-top: 1px solid var(--line);
   font-size: var(--t-sm);
   color: var(--stone);
+}
+.bottom a {
+  transition: color 0.3s;
+}
+.bottom a:hover {
+  color: var(--brass);
 }
 .totop {
   background: none;
