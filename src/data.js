@@ -12,7 +12,7 @@ export const contact = {
 // Thông tin chung của dự án (không đổi theo ngôn ngữ)
 export const projectsBase = [
   { slug: 'thanhhungphat', url: 'https://thanhhungphat.com/', domain: 'thanhhungphat.com', hue: 28 },
-  { slug: 'edubiz', url: 'https://earlychildhoodeducation.vercel.app/', domain: 'earlychildhoodeducation.vercel.app', hue: 320 },
+  { slug: 'edubiz', url: 'https://www.edubiz.vn/', domain: 'edubiz.vn', hue: 320 },
   { slug: 'ahtech', url: 'https://www.ahtechnology.vn/', domain: 'ahtechnology.vn', hue: 205 },
   { slug: 'bmcpack', url: 'https://bmc-five-delta.vercel.app/#/', domain: 'bmc-five-delta.vercel.app', hue: 150 },
   { slug: 'vitrina', url: 'https://vitrina.com.de/', domain: 'vitrina.com.de', hue: 265 }
