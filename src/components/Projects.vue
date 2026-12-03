@@ -103,6 +103,18 @@ onBeforeUnmount(() => ctx?.revert())
   gap: 20px;
   height: 100%;
 }
+/* Số dự án lẻ: thẻ cuối trải hết chiều ngang, ảnh bên trái, chữ bên phải */
+@media (min-width: 901px) {
+  .item:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+  }
+  .item:last-child:nth-child(odd) .card {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+    gap: clamp(24px, 3vw, 48px);
+    align-items: center;
+  }
+}
 .frame {
   display: flex;
   flex-direction: column;

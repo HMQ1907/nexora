@@ -91,14 +91,18 @@ onBeforeUnmount(() => ctx?.revert())
 .members {
   list-style: none;
   display: grid;
-  grid-template-columns: repeat(2, 1fr);
+  grid-template-columns: 1fr;
   gap: clamp(24px, 3vw, 48px);
 }
 .member {
   display: grid;
-  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1fr);
-  gap: clamp(20px, 2.4vw, 32px);
-  align-items: end;
+  grid-template-columns: minmax(0, 0.42fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 64px);
+  align-items: center;
+  max-width: 1000px;
+}
+.member .bio {
+  max-width: 52ch;
 }
 .frame {
   position: relative;
@@ -154,12 +158,8 @@ onBeforeUnmount(() => ctx?.revert())
   color: var(--stone);
 }
 @media (max-width: 1100px) {
-  .members {
-    grid-template-columns: 1fr;
-  }
   .member {
-    grid-template-columns: minmax(0, 0.7fr) minmax(0, 1fr);
-    align-items: center;
+    grid-template-columns: minmax(0, 0.6fr) minmax(0, 1fr);
   }
 }
 @media (max-width: 900px) {

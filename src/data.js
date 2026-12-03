@@ -14,7 +14,8 @@ export const projectsBase = [
   { slug: 'thanhhungphat', url: 'https://thanhhungphat.com/', domain: 'thanhhungphat.com', hue: 28 },
   { slug: 'edubiz', url: 'https://earlychildhoodeducation.vercel.app/', domain: 'earlychildhoodeducation.vercel.app', hue: 320 },
   { slug: 'ahtech', url: 'https://www.ahtechnology.vn/', domain: 'ahtechnology.vn', hue: 205 },
-  { slug: 'bmcpack', url: 'https://bmc-five-delta.vercel.app/#/', domain: 'bmc-five-delta.vercel.app', hue: 150 }
+  { slug: 'bmcpack', url: 'https://bmc-five-delta.vercel.app/#/', domain: 'bmc-five-delta.vercel.app', hue: 150 },
+  { slug: 'vitrina', url: 'https://vitrina.com.de/', domain: 'vitrina.com.de', hue: 265 }
 ]
 
 
@@ -103,21 +104,15 @@ export const content = {
       ]
     },
     founder: {
-      label: 'Đội ngũ Nexora',
-      title: 'Một người làm website thật đẹp, một người đưa khách hàng đến với nó.',
-      lead: 'Bạn làm việc trực tiếp với những người làm ra website của mình, từ buổi gặp đầu tiên đến sau khi bàn giao.',
+      label: 'Người đứng sau Nexora',
+      title: 'Bạn làm việc trực tiếp với người làm ra website của mình.',
+      lead: 'Không qua trung gian, không chuyển tay. Một đầu mối đồng hành cùng bạn, từ buổi gặp đầu tiên đến sau khi bàn giao.',
       members: [
         {
           photo: '/team-quang.jpg',
           name: 'Hồ Minh Quang',
           role: 'Nhà sáng lập, phụ trách thiết kế & xây dựng website',
           bio: 'Hơn 5 năm thiết kế và xây dựng hệ thống thương mại điện tử cho thị trường Nhật Bản, nơi đòi hỏi khắt khe về chất lượng và từng chi tiết. Trực tiếp thực hiện website cho Thành Hưng Phát, AH Technology và nhiều doanh nghiệp khác.'
-        },
-        {
-          photo: '/team-hoang.jpg',
-          name: 'Phạm Huy Hoàng',
-          role: 'Phụ trách quảng cáo, marketing & SEO',
-          bio: 'Hơn 7 năm làm quảng cáo, marketing và SEO website. Giúp website không chỉ đẹp mà còn có khách tìm đến: lên top Google, chạy quảng cáo hiệu quả và đo lường từng lượt liên hệ.'
         }
       ]
     },
@@ -144,7 +139,8 @@ export const content = {
         thanhhungphat: { name: 'Thành Hưng Phát', industry: 'Năng lượng, nhiên liệu công nghiệp', desc: 'Website doanh nghiệp cho nhà cung cấp than đá, nhiên liệu sinh khối cho lò hơi công nghiệp trên toàn quốc.', scope: ['Thiết kế', 'Website', 'Mobile', 'SEO'] },
         edubiz: { name: 'Edubiz Media', industry: 'Truyền thông, giáo dục', desc: 'Landing page cho đơn vị truyền thông giáo dục: sản xuất video, phim hoạt hình AI và xây dựng thương hiệu trường học.', scope: ['Thiết kế', 'Website', 'Mobile', 'SEO'] },
         ahtech: { name: 'AHTECH', industry: 'Công nghệ, chuyển đổi số', desc: 'Website cho đối tác chuyển đổi số: hạ tầng, phần mềm, điện toán đám mây và an ninh mạng cho doanh nghiệp.', scope: ['Thiết kế', 'Website', 'Mobile', 'SEO'] },
-        bmcpack: { name: 'BMC PACK', industry: 'Sản xuất, máy móc bao bì', desc: 'Website giới thiệu dây chuyền sản xuất bao bì carton sóng 4.0, phục vụ khách hàng tại hơn 40 quốc gia.', scope: ['Thiết kế', 'Website', 'Mobile', 'SEO'] }
+        bmcpack: { name: 'BMC PACK', industry: 'Sản xuất, máy móc bao bì', desc: 'Website giới thiệu dây chuyền sản xuất bao bì carton sóng 4.0, phục vụ khách hàng tại hơn 40 quốc gia.', scope: ['Thiết kế', 'Website', 'Mobile', 'SEO'] },
+        vitrina: { name: 'Vitrina', industry: 'Phần mềm trực tuyến, thương mại điện tử (Tây Ban Nha)', desc: 'Phần mềm trực tuyến cho khách hàng Tây Ban Nha: công cụ tự động tạo ảnh sản phẩm cho nhà bán hàng, nhanh và đồng bộ cho cả cửa hàng.', scope: ['Thiết kế', 'Ứng dụng web', 'Tạo ảnh tự động', 'Đa ngôn ngữ'] }
       }
     },
     contact: {
@@ -268,21 +264,15 @@ export const content = {
       ]
     },
     founder: {
-      label: 'The Nexora team',
-      title: 'One of us builds a beautiful website, the other brings customers to it.',
-      lead: 'You work directly with the people who build your website, from the first meeting to long after handover.',
+      label: 'The person behind Nexora',
+      title: 'You work directly with the person who builds your website.',
+      lead: 'No middlemen, no hand-offs. One point of contact from the first meeting to long after handover.',
       members: [
         {
           photo: '/team-quang.jpg',
           name: 'Ho Minh Quang',
           role: 'Founder, website design & build',
           bio: 'More than 5 years designing and building e-commerce systems for the Japanese market, where quality and detail are non-negotiable. Personally delivered websites for Thanh Hung Phat, AH Technology and many other businesses.'
-        },
-        {
-          photo: '/team-hoang.jpg',
-          name: 'Pham Huy Hoang',
-          role: 'Advertising, marketing & SEO',
-          bio: 'More than 7 years in advertising, marketing and website SEO. Makes sure your website is not only beautiful but found: ranking on Google, running effective ads and tracking every enquiry.'
         }
       ]
     },
@@ -308,7 +298,8 @@ export const content = {
         thanhhungphat: { name: 'Thanh Hung Phat', industry: 'Energy & industrial fuel', desc: 'Corporate website for a nationwide supplier of coal and biomass fuel for industrial boilers.', scope: ['Design', 'Website', 'Mobile', 'SEO'] },
         edubiz: { name: 'Edubiz Media', industry: 'Media & education', desc: 'Landing page for an education media studio producing videos, AI animation and school branding.', scope: ['Design', 'Website', 'Mobile', 'SEO'] },
         ahtech: { name: 'AHTECH', industry: 'Technology & digital transformation', desc: 'Website for a digital transformation partner offering infrastructure, software, cloud and cybersecurity.', scope: ['Design', 'Website', 'Mobile', 'SEO'] },
-        bmcpack: { name: 'BMC PACK', industry: 'Manufacturing & packaging machinery', desc: 'Showcase site for 4.0 corrugated carton production lines serving customers in more than 40 countries.', scope: ['Design', 'Website', 'Mobile', 'SEO'] }
+        bmcpack: { name: 'BMC PACK', industry: 'Manufacturing & packaging machinery', desc: 'Showcase site for 4.0 corrugated carton production lines serving customers in more than 40 countries.', scope: ['Design', 'Website', 'Mobile', 'SEO'] },
+        vitrina: { name: 'Vitrina', industry: 'SaaS & e-commerce (Spain)', desc: 'A SaaS platform for a Spanish client: a tool that automatically generates product images for online sellers, fast and consistent across the whole store.', scope: ['Design', 'SaaS web app', 'Automated image generation', 'Multilingual'] }
       }
     },
     contact: {
