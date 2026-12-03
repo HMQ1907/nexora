@@ -106,7 +106,6 @@ export const content = {
     founder: {
       label: 'Người đứng sau Nexora',
       title: 'Bạn làm việc trực tiếp với người làm ra website của mình.',
-      lead: 'Không qua trung gian, không chuyển tay. Một đầu mối đồng hành cùng bạn, từ buổi gặp đầu tiên đến sau khi bàn giao.',
       members: [
         {
           photo: '/team-quang.jpg',
@@ -266,7 +265,6 @@ export const content = {
     founder: {
       label: 'The person behind Nexora',
       title: 'You work directly with the person who builds your website.',
-      lead: 'No middlemen, no hand-offs. One point of contact from the first meeting to long after handover.',
       members: [
         {
           photo: '/team-quang.jpg',

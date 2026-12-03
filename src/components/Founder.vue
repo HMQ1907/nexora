@@ -3,11 +3,8 @@
   <section id="team" ref="root" class="section team">
     <div class="container">
       <div class="head">
-        <div>
-          <p class="label">{{ t.founder.label }}</p>
-          <h2 class="h2">{{ t.founder.title }}</h2>
-        </div>
-        <p class="lead">{{ t.founder.lead }}</p>
+        <p class="label">{{ t.founder.label }}</p>
+        <h2 class="h2">{{ t.founder.title }}</h2>
       </div>
 
       <ul class="members">
@@ -73,10 +70,6 @@ onBeforeUnmount(() => ctx?.revert())
   border-top: 1px solid var(--line);
 }
 .head {
-  display: grid;
-  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
-  gap: 40px;
-  align-items: end;
   margin-bottom: clamp(32px, 4vw, 56px);
 }
 .label {
@@ -160,12 +153,6 @@ onBeforeUnmount(() => ctx?.revert())
 @media (max-width: 1100px) {
   .member {
     grid-template-columns: minmax(0, 0.6fr) minmax(0, 1fr);
-  }
-}
-@media (max-width: 900px) {
-  .head {
-    grid-template-columns: 1fr;
-    gap: 12px;
   }
 }
 @media (max-width: 560px) {
